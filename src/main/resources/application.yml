@@ -1,0 +1,29 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      enabled: true
+      force: true
+
+spring:
+  profiles:
+    active: sqlite
+  datasource:
+    druid:
+      filters: stat
+
+mybatis:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  type-aliases-package: com.example.uav
+
+druid:
+  monitor:
+    username: admin
+    password: admin
+
+logging:
+  level:
+    com.example.uav: DEBUG
